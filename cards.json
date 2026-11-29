@@ -1,5 +1,15 @@
 [
   {
+    "phrase": "fix / revise / correct / amend / modify",
+    "translation": "修正する（何を直すかで使い分け）",
+    "note": "<b>fix</b>：日常で一番広い「直す」。ラテン語 <i>figere</i>（固定する）由来で、元は「固定する」→「ちゃんとした状態に据え直す」。仲間：<b>prefix</b>、<b>suffix</b>、<b>fixture</b>。<b>revise</b>：<b>re-</b>（再び）＋<b>vise</b>（見る ← <i>videre</i>）→「見直して手を入れる」。文章・計画・予測向き。仲間：<b>vision</b>、<b>video</b>、<b>supervise</b>、<b>evidence</b>。<b>correct</b>：<b>cor-</b>（強意）＋<b>rect</b>（まっすぐにする ← <i>regere</i>）→「誤りをまっすぐ正す」。仲間：<b>direct</b>、<b>rectangle</b>、<b>rectify</b>、<b>regulate</b>。<b>amend</b>：<b>a-/e-</b>（外へ）＋<b>mend</b>（欠点 ← <i>menda</i>）→「欠点を取り除く」。法令・契約・定款の修正（amendment）。mend（繕う）は amend の短縮形。<b>modify</b>：<b>mod</b>（程度・型 ← <i>modus</i>）＋<b>-ify</b>（する）→「型を部分的に変える」。仲間：<b>mode</b>、<b>model</b>、<b>moderate</b>。eg. <b>&quot;Let me fix that typo.&quot;</b>（その誤字、直しますね。）／<b>&quot;I revised my essay twice before submitting it.&quot;</b>（提出前にエッセイを2回修正しました。）／<b>&quot;The parties amended the agreement to extend the deadline.&quot;</b>（当事者は期限延長のために契約を修正しました。）"
+  },
+  {
+    "phrase": "have surgery / undergo surgery",
+    "translation": "手術を受ける（have an operation とも）",
+    "note": "<b>have</b> は「（出来事を）経験する」の have（have a haircut, have an accident と同じ）。<b>undergo</b>＝<b>under</b>（下を）＋<b>go</b>（行く）→「つらいことの下をくぐり抜ける」で、硬い書き言葉向き。<b>surgery</b> はギリシャ語 <i>kheirourgia</i>＝<b>kheir</b>（手）＋<b>ergon</b>（仕事）→「手でする仕事」。同じ ergon：<b>energy</b>、<b>allergy</b>、<b>synergy</b>、<b>ergonomics</b>。同じ kheir/chiro-：<b>chiropractor</b>（手技療法士）。<b>operation</b> はラテン語 <i>opus</i>（仕事）系で <b>opera</b>、<b>cooperate</b> の仲間。米：have surgery（不可算が基本）、英：have an operation が自然。部位は <b>on</b>：have surgery on my knee（接触の on＝そこに手を加える）。医師側は operate on someone。英では surgery＝診療所（GP surgery）の意味もある。eg. <b>&quot;My dad had surgery on his knee last month.&quot;</b>（父は先月、膝の手術を受けました。）／<b>&quot;She's going to have an operation next week.&quot;</b>（彼女は来週手術を受ける予定です。）"
+  },
+  {
     "phrase": "polite",
     "translation": "礼儀正しい・丁寧な・失礼のない（形）／昔は「磨かれた」→「洗練された」",
     "note": "<b>pol-</b>（磨く ← ラテン語 <i>polire</i>）＋<b>-ite</b>（<i>-itus</i>＝〜された）。ラテン語 <i>politus</i>（磨かれた→洗練された）が語源で、「<b>角が取れて滑らかに磨かれた振る舞い</b>」→「礼儀正しい」。同じ語根 <b>pol-</b>（磨く）：<b>polish</b>（磨く）、<b>politesse</b>（礼儀正しさ）、<b>interpolate</b>（間に手を入れて磨き直す→書き換える・補間する）。反対語は <b>impolite</b>（<b>im-</b>＝否定＋磨かれていない→無作法な）。※ <b>politics</b> は <i>polis</i>（都市国家）由来で別語源です。<b>polite</b> は「<b>表面上きちんとした振る舞い・言葉づかい</b>」で、温かみまでは含まないこともあります。<b>courteous</b> は「相手への配慮を積極的に示す」、<b>civil</b> は「最低限の礼儀は守る」、<b>well-mannered</b> は「行儀がよい（性質）」。eg. <b>&quot;It's not polite to interrupt people when they're talking.&quot;</b>（人が話している最中に遮るのは失礼です。）／<b>&quot;If you can't be pleasant, at least be polite.&quot;</b>（愛想よくできなくても、せめて礼儀は守りなさい。）"
@@ -67,7 +77,7 @@
   {
     "phrase": "fend for oneself",
     "translation": "自力で何とかする・人に頼らず自活する",
-    "note": "<b>fend</b>（身を守る・切り抜ける）+ <b>for</b>（〜のために）+ <b>oneself</b>（自分自身）＝助けがない状況で自分の身を守り、必要なことを自力でこなす。<b>fend off</b> は「（攻撃・危険などを）撃退する」。eg. <b>&quot;The children were left to fend for themselves.&quot;</b>（子どもたちは誰の助けもなく、自分たちで何とかするしかなかった。）<b>support oneself</b>＝経済的に自活する、<b>take care of oneself</b>＝自分の面倒を見る、<b>fend for oneself</b>＝援助なしで生き抜く。"
+    "note": "<b>fend</b>（身を守る・切り抜ける）+ <b>for</b>（〜のために）+ <b>oneself</b>（自分自身）＝助けがない状況で自分の身を守り、必要なことを自力でこなす。<b>fend</b> は <b>defend</b> の頭の de- が落ちた短縮形で、語根 fend＝「打つ・たたく」（<b>offend</b>・<b>defendant</b> と同じ語根）。「打って敵を遠ざける」→「自分の身を守る」→「自分の面倒を自分で見る」と意味が広がった。<b>fend off</b> は「（攻撃・危険などを）撃退する」。eg. <b>&quot;The children were left to fend for themselves.&quot;</b>（子どもたちは誰の助けもなく、自分たちで何とかするしかなかった。）<b>support oneself</b>＝経済的に自活する、<b>take care of oneself</b>＝自分の面倒を見る、<b>fend for oneself</b>＝援助なしで生き抜く。"
   },
   {
     "phrase": "work out of a car",
