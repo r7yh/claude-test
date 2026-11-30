@@ -1,5 +1,10 @@
 [
   {
+    "phrase": "salience / salient",
+    "translation": "顕著さ・目立つこと（salient＝際立った、最も重要な）",
+    "note": "<b>salient</b>＝<b>sal</b>（跳ぶ ← <i>salire</i>）＋<b>-ent</b>（～する）→「ピョンと飛び出して目につく」。<b>salience</b> は <b>-ce</b>（名詞化）で「目立ち度・注意の引きやすさ」。仲間：<b>assault</b>（as-＝～へ＋跳ぶ→襲いかかる）、<b>result</b>（re-＝後ろへ＋跳ぶ→跳ね返ってきたもの→結果）、<b>insult</b>（in-＋跳ぶ→飛びかかる→侮辱）、<b>exult</b>（ex-＝外へ＋跳ぶ→躍り上がって喜ぶ）、<b>resilient</b>（跳ね返る→回復力のある）、<b>sally</b>（出撃）。使い方：<b>salient point</b>（最重要論点）、<b>the salience of an issue</b>（その問題の注目度）。近義語との区別：<b>prominent</b>（位置・地位で目立つ）、<b>conspicuous</b>（悪目立ちも含め目につく）、<b>striking</b>（強烈な印象）、<b>notable</b>（注目に値する）。eg. <b>&quot;The most salient point in the contract is the termination clause.&quot;</b>（契約書で最も重要な点は解除条項だ。）"
+  },
+  {
     "phrase": "fix / revise / correct / amend / modify",
     "translation": "修正する（何を直すかで使い分け）",
     "note": "<b>fix</b>：日常で一番広い「直す」。ラテン語 <i>figere</i>（固定する）由来で、元は「固定する」→「ちゃんとした状態に据え直す」。仲間：<b>prefix</b>、<b>suffix</b>、<b>fixture</b>。<b>revise</b>：<b>re-</b>（再び）＋<b>vise</b>（見る ← <i>videre</i>）→「見直して手を入れる」。文章・計画・予測向き。仲間：<b>vision</b>、<b>video</b>、<b>supervise</b>、<b>evidence</b>。<b>correct</b>：<b>cor-</b>（強意）＋<b>rect</b>（まっすぐにする ← <i>regere</i>）→「誤りをまっすぐ正す」。仲間：<b>direct</b>、<b>rectangle</b>、<b>rectify</b>、<b>regulate</b>。<b>amend</b>：<b>a-/e-</b>（外へ）＋<b>mend</b>（欠点 ← <i>menda</i>）→「欠点を取り除く」。法令・契約・定款の修正（amendment）。mend（繕う）は amend の短縮形。<b>modify</b>：<b>mod</b>（程度・型 ← <i>modus</i>）＋<b>-ify</b>（する）→「型を部分的に変える」。仲間：<b>mode</b>、<b>model</b>、<b>moderate</b>。eg. <b>&quot;Let me fix that typo.&quot;</b>（その誤字、直しますね。）／<b>&quot;I revised my essay twice before submitting it.&quot;</b>（提出前にエッセイを2回修正しました。）／<b>&quot;The parties amended the agreement to extend the deadline.&quot;</b>（当事者は期限延長のために契約を修正しました。）"
@@ -1458,5 +1463,20 @@
     "phrase": "There were hardly any. / Almost none.",
     "translation": "（話せてよかった人は）ほとんどいなかった／ほとんどいない",
     "note": "<b>hardly</b> は <b>hard</b>（堅い・厳しい、古英語 <i>heard</i>）＋<b>-ly</b> で、「かろうじて・ほとんど〜ない」がコアイメージ。否定の意味を副詞に載せ、後ろに <b>any</b>（「どれでも一つ」＝範囲を決めない）を置くことで「ほとんど何も（誰も）ない」になる。<b>none</b> は <b>no</b>＋<b>one</b>（一つもない・誰もいない）で、<b>almost none</b>＝ほとんどゼロ。語幹共有語：<b>hardly ever</b>（ほとんど〜しない）、<b>hardly anyone</b>（ほとんど誰も〜ない）、<b>hardly anything</b>、<b>none of</b> 〜、<b>next to none</b>（ほとんど〜ない）。collocation: <b>hardly any ＋ 複数名詞</b>（<i>There were hardly any people.</i>）、<b>almost none of the</b> 〜、<b>hardly any time left</b>。近義語との区別：<b>barely any</b> は「かろうじて少しある」（わずかにある寄り）、<b>hardly any</b> は「ほとんどない」寄り。<b>almost no ＋ 名詞</b>（<i>almost no people</i>）は名詞付き、<b>almost none</b> は名詞なしの短い答え・代名詞として使う。eg. <b>&quot;There were hardly any people I was glad to talk to.&quot;</b>（話せてよかった人はほとんどいなかった、2026-11-29 本人質問）／<b>&quot;Almost none.&quot;</b>（ほとんどいない、短い答え）／<b>&quot;There was hardly any time left.&quot;</b>（残り時間はほとんどなかった。）"
+  },
+  {
+    "phrase": "the same as ~ / equal to ~",
+    "translation": "〜と同じ（期間・程度の一致）／〜に等しい（数値の一致）",
+    "note": "<b>the same as</b> は「前回と同じ期間・程度」のように、性質や程度の一致を言うときの定番。<b>equal to</b> は数値・量の厳密な一致（2 + 2 is equal to 4）。語源：<b>same</b> は古ノルド語 <i>samr</i>（同じ）→ same；<b>equal</b> はラテン語 <i>aequalis</i>（等しい、aequus＝平らな）。collocation: <b>the same as ~</b> / <b>the same ~ as ...</b> / <b>equal to ~</b> / <b>be equal in ~</b>。近義語：<b>identical to ~</b>（完全に同一）/ <b>similar to ~</b>（似ている）。eg. <b>&quot;The swelling will last about the same as last time.&quot;</b>（腫れは前回と同じくらい続くでしょう。）/ <b>&quot;It took the same amount of time as before.&quot;</b>（前回と同じ時間がかかった。）"
+  },
+  {
+    "phrase": "with + 名詞 + 補語（付帯状況）",
+    "translation": "〜という状況で／〜を控えて",
+    "note": "<b>with + 名詞 + 補語</b>（形容詞・分詞・前置詞句）で「〜という付帯状況」を表す。<b>with</b> のコアイメージは「〜と一緒に・〜を伴って」で、状況を「連れて」文に添える形。補語は coming up（進行形・これから起きること）や to look after（これからすること）など。collocation: <b>With the exam coming up, ...</b> / <b>With two kids to look after, ...</b> / <b>With no time left, ...</b>。近義語：<b>as ~</b> / <b>given ~</b>（前提として）。eg. <b>&quot;With the exam coming up, I can't relax.&quot;</b>（試験を控えて、落ち着かない。）/ <b>&quot;With surgery scheduled for next week, I need to finish work by Dec 8.&quot;</b>（来週手術を控えて、12月8日までに仕事を終える必要がある。）"
+  },
+  {
+    "phrase": "There is / are no ~",
+    "translation": "〜は（ひとつも／誰も）いない",
+    "note": "<b>there is / are</b> 構文で <b>no</b> を使うとき、動詞の単複は <b>no の後ろの名詞</b>で決まる。<b>no reply</b>（単数）→ <b>There is still no reply.</b> / <b>no replies</b>（複数）→ <b>There are still no replies.</b>。<b>no</b> は「ゼロ」を表す限定詞で、動詞は後ろの名詞に一致する。collocation: <b>There is no ~</b> / <b>There are no ~</b> / <b>There are still no replies.</b>。近義語：<b>There isn't any ~</b> / <b>There aren't any ~</b>。eg. <b>&quot;There are still no replies.&quot;</b>（まだ誰からも返信がない。）/ <b>&quot;There is no reply yet.&quot;</b>（まだ返信がない。）"
   }
 ]
