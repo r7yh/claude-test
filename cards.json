@@ -1,5 +1,20 @@
 [
   {
+    "phrase": "collect dots / put dots out there",
+    "translation": "繋がるか分からないけど、点をまいておく・点を集めておく",
+    "note": "<b>collect</b>＝com-（一緒に）＋lect（集める ← Latin <i>legere</i>）→「バラバラのものを集める」。core image は「線を引く前に、点だけを先に貯める」。Jobs の <b>connect the dots</b>（後から点と点をつなぐ）の前段。使い方：<b>just collecting dots</b>、<b>put dots out there</b>。近義との区別：<b>connect the dots</b> は後から意味が分かる段階、<b>collect dots</b> は使い道が分からない段階で経験を積むこと。eg. <b>&quot;For now, I'm just collecting dots.&quot;</b>（今は、繋がるか分からないけど点を集めているところです。）／<b>&quot;Just put the dots out there and trust they'll connect later.&quot;</b>（とりあえず点を置いておいて、後で繋がると信じる。）"
+  },
+  {
+    "phrase": "plant seeds / sow seeds",
+    "translation": "繋がるか分からないけど、種を蒔いておく",
+    "note": "<b>seed</b> は「種」。core image は「どの種が芽吹くか分からずに蒔く」。<b>sow</b>（発音は /soʊ/）は「種を蒔く」の動詞で、<b>sow the seeds of ~</b> の形も使う。使い方：<b>plant seeds for the future</b>、<b>plant a seed</b>（きっかけを作る）。近義との区別：<b>collect dots</b> が経験の蓄積なら、こちらは将来の成長・成果への期待を含む。eg. <b>&quot;I'm just planting seeds. I don't know which ones will grow.&quot;</b>（ただ種を蒔いているだけです。どれが育つかは分かりません。）"
+  },
+  {
+    "phrase": "instinct / instinctive",
+    "translation": "本能（instinctive＝本能的な）",
+    "note": "<b>instinct</b>＝<b>in-</b>（～に向けて）＋<b>stinct</b>（突く ← <i>stinguere</i>）→「内側から突き動かされる衝動」。仲間：<b>distinguish</b>（dis-＝離して＋突く→突いて区別する）、<b>extinguish</b>（ex-＝外へ＋突く→火を突き消す）、<b>instigate</b>（in-＋突く→けしかける）、<b>stimulus</b>（突き棒→刺激）。※同じ語根の仲間かどうかは語によって諸説あり。使い方：<b>by instinct</b>（本能で）、<b>survival instinct</b>（生存本能）、<b>maternal instinct</b>（母性本能）、<b>gut instinct</b>（直感）、<b>instinctively</b>（本能的に）。近義語との区別：<b>intuition</b>（経験の蓄積による直感）、<b>impulse</b>（その場の衝動）、<b>innate</b>（生まれつきの）。eg. <b>&quot;Animals have a survival instinct.&quot;</b>（動物には生存本能があります。）／<b>&quot;I trusted my instinct and turned down the offer.&quot;</b>（本能を信じてその話を断りました。）"
+  },
+  {
     "phrase": "salience / salient",
     "translation": "顕著さ・目立つこと（salient＝際立った、最も重要な）",
     "note": "<b>salient</b>＝<b>sal</b>（跳ぶ ← <i>salire</i>）＋<b>-ent</b>（～する）→「ピョンと飛び出して目につく」。<b>salience</b> は <b>-ce</b>（名詞化）で「目立ち度・注意の引きやすさ」。仲間：<b>assault</b>（as-＝～へ＋跳ぶ→襲いかかる）、<b>result</b>（re-＝後ろへ＋跳ぶ→跳ね返ってきたもの→結果）、<b>insult</b>（in-＋跳ぶ→飛びかかる→侮辱）、<b>exult</b>（ex-＝外へ＋跳ぶ→躍り上がって喜ぶ）、<b>resilient</b>（跳ね返る→回復力のある）、<b>sally</b>（出撃）。使い方：<b>salient point</b>（最重要論点）、<b>the salience of an issue</b>（その問題の注目度）。近義語との区別：<b>prominent</b>（位置・地位で目立つ）、<b>conspicuous</b>（悪目立ちも含め目につく）、<b>striking</b>（強烈な印象）、<b>notable</b>（注目に値する）。eg. <b>&quot;The most salient point in the contract is the termination clause.&quot;</b>（契約書で最も重要な点は解除条項だ。）"
@@ -1478,5 +1493,15 @@
     "phrase": "There is / are no ~",
     "translation": "〜は（ひとつも／誰も）いない",
     "note": "<b>there is / are</b> 構文で <b>no</b> を使うとき、動詞の単複は <b>no の後ろの名詞</b>で決まる。<b>no reply</b>（単数）→ <b>There is still no reply.</b> / <b>no replies</b>（複数）→ <b>There are still no replies.</b>。<b>no</b> は「ゼロ」を表す限定詞で、動詞は後ろの名詞に一致する。collocation: <b>There is no ~</b> / <b>There are no ~</b> / <b>There are still no replies.</b>。近義語：<b>There isn't any ~</b> / <b>There aren't any ~</b>。eg. <b>&quot;There are still no replies.&quot;</b>（まだ誰からも返信がない。）/ <b>&quot;There is no reply yet.&quot;</b>（まだ返信がない。）"
+  },
+  {
+    "phrase": "even so / nevertheless / still",
+    "translation": "それにもかかわらず（文と文をつなぐ）",
+    "note": "<b>even so</b>＝even（〜でさえ）＋so（そのように）→「そうであっても」。core image は「前の事情があっても、それでも」。文頭・文中の副詞として使う。<b>nevertheless</b>＝never＋the＋less（決して〜でなく）→「それにもかかわらず」。even so よりフォーマルで、書き言葉・スピーチ寄り。<b>still</b> のコアは「じっと・変わらずに」→状況が変わらないまま続く「それでもなお」。区別：この3つは文と文をつなぐ副詞・接続副詞（文頭に置く）。名詞を取る形は <b>despite / in spite of</b>（別行）。collocation: <b>Even so, ...</b> / <b>Nevertheless, ...</b> / <b>Still, ...</b> / <b>But even so, ...</b>。eg. <b>&quot;Even so, he blamed me for that.&quot;</b>（それにもかかわらず、彼はその件で私を責めた。）/ <b>&quot;Nevertheless, we decided to go ahead.&quot;</b>（それにもかかわらず、私たちは進めることにした。）"
+  },
+  {
+    "phrase": "despite / in spite of",
+    "translation": "〜にもかかわらず（名詞を取る）",
+    "note": "<b>despite</b>＝de-（下に）＋<b>spite</b>（悪意・意地悪）→「敵意を下に置く」→「〜にもかかわらず」。前置詞で、後ろに名詞・動名詞を取る。<b>in spite of</b> は spite を名詞として使う句で、意味は despite と同じ。区別：<b>despite に of は付けない</b>（despite of は誤り）。文と文をつなぐ形は <b>even so / nevertheless / still</b>（別行）。collocation: <b>despite + 名詞 / -ing</b> / <b>in spite of + 名詞 / -ing</b> / <b>despite the fact that + 節</b>。eg. <b>&quot;Despite his miscommunication, he blamed me for that.&quot;</b>（彼の連絡ミスにもかかわらず、彼はその件で私を責めた。）/ <b>&quot;In spite of the rain, we went out.&quot;</b>（雨にもかかわらず、私たちは出かけた。）"
   }
 ]
