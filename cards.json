@@ -1,5 +1,10 @@
 [
   {
+    "phrase": "put out",
+    "translation": "発行する・世に出す／（火を）消す／外に出す",
+    "note": "<b>put</b>（置く）＋<b>out</b>（外へ）→「内側のものを外へ出す」が core image。発行の意味は「作品や号を世の中へ出す」から。Jobs のスピーチ：<b>put out a final issue</b>（最終号を出した）、<b>put out several issues</b>。使い方：<b>put out a book / an album</b>（本・アルバムを出す）、<b>put out a fire / a cigarette</b>（火・タバコを消す）、<b>put out the trash</b>（ゴミを外に出す）。近義との区別：<b>publish</b> は出版の公式な言い方、<b>put out</b> は「世に出す」動作そのものに焦点がある口語的な言い方。<b>release</b> は発売・公開全般。eg. <b>&quot;They put out a final issue.&quot;</b>（彼らは最終号を出した。）"
+  },
+  {
     "phrase": "collect dots / put dots out there",
     "translation": "繋がるか分からないけど、点をまいておく・点を集めておく",
     "note": "<b>collect</b>＝com-（一緒に）＋lect（集める ← Latin <i>legere</i>）→「バラバラのものを集める」。core image は「線を引く前に、点だけを先に貯める」。Jobs の <b>connect the dots</b>（後から点と点をつなぐ）の前段。使い方：<b>just collecting dots</b>、<b>put dots out there</b>。近義との区別：<b>connect the dots</b> は後から意味が分かる段階、<b>collect dots</b> は使い道が分からない段階で経験を積むこと。eg. <b>&quot;For now, I'm just collecting dots.&quot;</b>（今は、繋がるか分からないけど点を集めているところです。）／<b>&quot;Just put the dots out there and trust they'll connect later.&quot;</b>（とりあえず点を置いておいて、後で繋がると信じる。）"
@@ -1503,5 +1508,15 @@
     "phrase": "despite / in spite of",
     "translation": "〜にもかかわらず（名詞を取る）",
     "note": "<b>despite</b>＝de-（下に）＋<b>spite</b>（悪意・意地悪）→「敵意を下に置く」→「〜にもかかわらず」。前置詞で、後ろに名詞・動名詞を取る。<b>in spite of</b> は spite を名詞として使う句で、意味は despite と同じ。区別：<b>despite に of は付けない</b>（despite of は誤り）。文と文をつなぐ形は <b>even so / nevertheless / still</b>（別行）。collocation: <b>despite + 名詞 / -ing</b> / <b>in spite of + 名詞 / -ing</b> / <b>despite the fact that + 節</b>。eg. <b>&quot;Despite his miscommunication, he blamed me for that.&quot;</b>（彼の連絡ミスにもかかわらず、彼はその件で私を責めた。）/ <b>&quot;In spite of the rain, we went out.&quot;</b>（雨にもかかわらず、私たちは出かけた。）"
+  },
+  {
+    "phrase": "prefrontal cortex",
+    "translation": "前頭前野",
+    "note": "<b>prefrontal</b>＝pre-（前に）＋<b>frontal</b>（前頭葉の）→「前頭葉の前部」。<b>cortex</b> はラテン語 <i>cortex</i>（樹皮・外皮）→脳の表面を覆う皮質。core image は脳の最前部にある「司令塔」で、計画・判断・衝動の抑制を担う。語幹共有語：<b>frontal lobe</b>（前頭葉）／<b>cerebral cortex</b>（大脳皮質）。collocation: <b>the prefrontal cortex</b> / <b>prefrontal cortex activity</b> / <b>stress weakens the prefrontal cortex</b>。近義語との区別：<b>frontal lobe</b> は前頭葉全体、<b>prefrontal cortex</b> はその前部（高次機能の中心）。<b>brain / mind</b> は脳・心全体。eg. <b>&quot;Stress makes your prefrontal cortex weaker, and you start wanting junk food.&quot;</b>（ストレスで前頭前野が弱くなり、ジャンクフードが欲しくなる。）"
+  },
+  {
+    "phrase": "start wanting ~ / get to ~",
+    "translation": "〜したくなる／〜する機会を得る・〜できるようになる",
+    "note": "<b>start wanting</b> は欲求が「生まれる」開始の意味。<b>get to ~</b> の <b>get</b> のコアは「到達する・手に入れる」→「〜する機会を得る・〜できるようになる」で、欲求の発生には使わない。区別：<b>get to want ~</b> とは言わない（get to はチャンス・許可・能力の到達）。次第に欲するようになる、は <b>come to want ~</b>。collocation: <b>start wanting junk food</b> / <b>start to want ~</b> / <b>get to do ~</b> / <b>get to see ~</b> / <b>get to work with ~</b>。eg. <b>&quot;Stress makes your prefrontal cortex weaker, and you start wanting junk food.&quot;</b>（ストレスで前頭前野が弱くなり、ジャンクフードが欲しくなる。）/ <b>&quot;I got to work with many companies.&quot;</b>（多くの企業と仕事をする機会を得た。）"
   }
 ]
