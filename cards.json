@@ -1,5 +1,15 @@
 [
   {
+    "phrase": "pay off",
+    "translation": "努力が実を結ぶ・報われる／（借金を）完済する",
+    "note": "<b>pay</b>（払う）＋<b>off</b>（離れる・切り離す）。off の core image は「離れる」→払い切って債務から離れる＝完済。そこから「先に出した分が返ってくる」→努力・投資が実を結ぶ、に伸びた。使い方：<b>pay off a loan</b>（ローンを完済する）、<b>hard work pays off</b>（努力は報われる）。近義との区別：<b>pay back</b> は借りたものを返す、<b>pay for</b> は代金を払う。<b>be worth it</b> は「割に合う」の評価だけだが、pay off には「先行投資→回収」の構図がある。eg. <b>&quot;Reading that book paid off.&quot;</b>（あの本を読んだのが実を結んだ。）"
+  },
+  {
+    "phrase": "self-development",
+    "translation": "自己啓発",
+    "note": "<b>self</b>（自分）＋<b>develop</b>（発展させる）＋<b>-ment</b>（名詞化）。<b>develop</b> は de-（ほどく・取り除く）＋velop（包む ← 古フランス語）→「包みをほどいて広げる」が core image。包まれていたものが開いて伸びるイメージ。<b>envelope</b>（封筒）は en-＋velop で「包むもの」側の親戚。使い方：<b>personal and professional self-development</b>（人間面と仕事面の自己啓発）、<b>a self-development book</b> は通じるが、本のジャンル名としては <b>self-help</b> が定番。近義との区別：<b>self-improvement</b> は「今の自分を良くする」改善寄りでほぼ同義、<b>self-help</b> は自分で自分を助ける発想で書籍ジャンルの名、<b>personal growth</b> は人間的な成長そのもの。eg. <b>&quot;He spends his weekends on self-development.&quot;</b>（彼は週末を自己啓発に使っている。）"
+  },
+  {
     "phrase": "put out",
     "translation": "発行する・世に出す／（火を）消す／外に出す",
     "note": "<b>put</b>（置く）＋<b>out</b>（外へ）→「内側のものを外へ出す」が core image。発行の意味は「作品や号を世の中へ出す」から。Jobs のスピーチ：<b>put out a final issue</b>（最終号を出した）、<b>put out several issues</b>。使い方：<b>put out a book / an album</b>（本・アルバムを出す）、<b>put out a fire / a cigarette</b>（火・タバコを消す）、<b>put out the trash</b>（ゴミを外に出す）。近義との区別：<b>publish</b> は出版の公式な言い方、<b>put out</b> は「世に出す」動作そのものに焦点がある口語的な言い方。<b>release</b> は発売・公開全般。eg. <b>&quot;They put out a final issue.&quot;</b>（彼らは最終号を出した。）"
@@ -1518,5 +1528,10 @@
     "phrase": "start wanting ~ / get to ~",
     "translation": "〜したくなる／〜する機会を得る・〜できるようになる",
     "note": "<b>start wanting</b> は欲求が「生まれる」開始の意味。<b>get to ~</b> の <b>get</b> のコアは「到達する・手に入れる」→「〜する機会を得る・〜できるようになる」で、欲求の発生には使わない。区別：<b>get to want ~</b> とは言わない（get to はチャンス・許可・能力の到達）。次第に欲するようになる、は <b>come to want ~</b>。collocation: <b>start wanting junk food</b> / <b>start to want ~</b> / <b>get to do ~</b> / <b>get to see ~</b> / <b>get to work with ~</b>。eg. <b>&quot;Stress makes your prefrontal cortex weaker, and you start wanting junk food.&quot;</b>（ストレスで前頭前野が弱くなり、ジャンクフードが欲しくなる。）/ <b>&quot;I got to work with many companies.&quot;</b>（多くの企業と仕事をする機会を得た。）"
+  },
+  {
+    "phrase": "routinely",
+    "translation": "決まって・日常的に",
+    "note": "<b>routine</b>（決まった手順・日課）＋ <b>-ly</b>（副詞化）。語源はフランス語 <b>route</b>（道・経路）→「いつも通る道」→「決まった手順」。core image は「いつも同じ手順で繰り返されること」で、習慣として当たり前のように行われるニュアンス。語幹共有語：<b>routine</b>（名詞・形容詞：日課の）／<b>routine check</b>（定期点検）／<b>routine work</b>（定型業務）。collocation: <b>routinely check ~</b> / <b>do something routinely</b> / <b>routinely scheduled</b>。近義語との区別：<b>usually</b> は「たいてい・普通は」で頻度の話、<b>regularly</b> は「規則的に・定期的に」で間隔の話、<b>routinely</b> は「決まった手順として・当たり前のように」で習慣化された手順の話。eg. <b>&quot;I routinely check my email in the morning.&quot;</b>（朝は決まってメールをチェックする。）"
   }
 ]
