@@ -1,5 +1,40 @@
 [
   {
+    "phrase": "hardly / scarcely / rarely / seldom / barely（準否定語）",
+    "translation": "ほとんど〜ない／めったに〜ない（形は肯定文でも意味は否定）",
+    "note": "これらは<b>否定語を付けなくても、それ自体が「ほとんどない」を表す準否定語</b>。だから <b>not と重ねない</b>（× don't hardly）。<b>hardly</b>＝hard（厳しい・骨が折れる）＋-ly →「骨を折ってやっとのことで」→ほとんど〜ない（程度）。<b>scarcely</b>＝scarce（乏しい）＋-ly →ほとんど〜ない（程度。hardly より硬め）。<b>rarely</b>＝rare（まれな）＋-ly →めったに〜ない（頻度）。<b>seldom</b>＝古英語 <i>seldum</i>（まれに）→めったに〜ない（頻度。rarely より硬い書き言葉）。<b>barely</b>＝bare（むき出しの）＋-ly →かろうじて〜する（ぎりぎりある）。使い分けは軸で整理：<b>程度</b>は hardly / scarcely / barely、<b>頻度</b>は rarely / seldom。語幹共有語：<b>hard</b>（hardship＝困難）、<b>scarce</b>（scarcity＝不足）、<b>rare</b>（rarity＝希少性）。<b>hardly any / hardly anyone / hardly ever</b> のように any 系と組むのが定番。また文頭に置くと倒置になる：<b>Hardly had I arrived when ...</b>（着くか着かないうちに…）、<b>Rarely do I eat out.</b>（外食はめったにしない）。eg. <b>&quot;I hardly know him.&quot;</b>（彼のことはほとんど知らない。）／<b>&quot;I rarely eat out.&quot;</b>（めったに外食しない。）／<b>&quot;She seldom complains.&quot;</b>（彼女はめったに文句を言わない。）／<b>&quot;I could scarcely believe it.&quot;</b>（ほとんど信じられなかった。）"
+  },
+  {
+    "phrase": "barely",
+    "translation": "かろうじて・ほとんど〜ない（形は肯定文でも意味は否定寄り）",
+    "note": "<b>bare</b>（裸の・むき出しの・ぎりぎりの）＋<b>-ly</b>（副詞化）。古英語 <i>bær</i>（裸の）が語源で、「余分なものがなく、ぎりぎりしか残っていない」が core image。<b>barely</b> 自体は肯定文の形のまま、「ほとんど〜ない」という否定的な意味を持つ準否定語。そのため <b>barely anyone / barely anything / barely ever</b> のように any 系と組み、二重否定にはしない（× don't barely）。語幹共有語：<b>bare</b>（裸の）、<b>barefoot</b>（裸足の）、<b>bare minimum</b>（最低限）、<b>bareback</b>（鞍なしの）。<b>hardly</b>・<b>scarcely</b> も同じ準否定語。使い分け：<b>barely</b>＝かろうじて〜できた（わずかにある寄り：I barely made it.）、<b>hardly</b>＝ほとんど〜ない（ない寄り：I hardly know him.）、<b>scarcely</b>＝硬めの書き言葉。eg. <b>&quot;I barely talked to anyone today.&quot;</b>（今日はほとんど誰とも話さなかった。）／<b>&quot;I barely made it to the station on time.&quot;</b>（ぎりぎり駅に間に合った。）"
+  },
+  {
+    "phrase": "drop in on",
+    "translation": "（人のところに）ふらっと立ち寄る・ちょっと顔を出す",
+    "note": "<b>drop</b>（落ちる→ふいに現れる）＋<b>in</b>（中へ）＋<b>on</b>（相手に接する）＝予定なしに人のところへポンと落ちるように入っていくイメージ。on の後ろは<b>人</b>、場所なら <b>drop in at</b>（drop in at the office）。同系統：<b>drop by</b>（ついでに寄る）、<b>drop off</b>（人や物を降ろす・届ける）、<b>drop out</b>（抜ける・中退する）。eg. <b>&quot;I'll drop in on my grandparents this weekend.&quot;</b>（今週末、祖父母のところにちょっと寄ります。）類義語：<b>visit</b> は予定した訪問も含む一般語、<b>stop by / drop by</b> はついでに寄る、<b>drop in on</b> は予告なしに人を訪ねる点が核。"
+  },
+  {
+    "phrase": "embarrassed",
+    "translation": "恥ずかしい（人前できまりが悪い）、気まずい",
+    "note": "フランス語 embarrasser 由来。em-（中に）＋ barra（棒・障害物）＝障害物に阻まれて身動きが取れない、が核。関連語: bar（棒・障害）、barrier（障壁）、embargo（通商停止）。eg. <b>&quot;I felt so embarrassed when I forgot his name.&quot;</b>（彼の名前を忘れてしまって、すごく恥ずかしかった。）／<b>&quot;How embarrassing!&quot;</b>（恥ずかしい！）。類義語: ashamed は自分の行いを恥じる（罪悪感寄り）、shy は照れ・人見知り、embarrassed は人前で気まずい思いをすること。"
+  },
+  {
+    "phrase": "modest",
+    "translation": "謙虚な／控えめな、ささやかな",
+    "note": "mod- はラテン語 modus「尺度・限度」。限度の中に収まる＝出過ぎない、が核。関連語: moderate（適度な）、modify（加減して変える）、mode（様式・最頻値）。eg. <b>&quot;He is modest about his achievements.&quot;</b>（彼は自分の功績を鼻にかけない。）／<b>&quot;a modest income&quot;</b>（ささやかな収入）。類義語: humble はへりくだる姿勢が強い、shy は人見知り、modest は能力や規模を大きく見せないこと。"
+  },
+  {
+    "phrase": "diligent / diligence",
+    "translation": "勤勉な／勤勉さ（due diligence＝デューデリジェンス）",
+    "note": "<b>di-</b>（離して・選り分けて ← <i>dis-</i>）＋<b>lig</b>（選ぶ ← <i>legere</i>）＋<b>-ent</b>（〜している）→ ラテン語 <i>diligere</i>「選び出して大切にする」→「大事だから手を抜かず丁寧に取り組む」＝勤勉。同じ leg/lig：<b>select</b>、<b>elect</b>、<b>collect</b>、<b>intelligent</b>（間から選び取る）、<b>elegant</b>（選び抜かれた）、<b>neglect</b>（拾わない＝怠る、diligent の反対）。類義語：<b>hardworking</b>（口語で一番自然、量的によく働く）、<b>diligent</b>（丁寧さ・継続性に焦点）、<b>industrious</b>（常に働き続ける性質、やや硬い）、<b>assiduous</b>（ad＋sedere「そばに座り続ける」→粘り強く丹念、硬い）、<b>conscientious</b>（良心的で責任感がある）。eg. <b>&quot;She's a diligent student who never misses a deadline.&quot;</b>（彼女は締切を一度も破らない勤勉な学生です。）／<b>&quot;We need to complete due diligence before signing.&quot;</b>（署名前にデューデリジェンスを終える必要があります。）"
+  },
+  {
+    "phrase": "graduate / undergraduate / graduate student (grad student)",
+    "translation": "大学卒業者（可算）／学部生／大学院生",
+    "note": "<b>graduate</b> はラテン語 <i>gradus</i>（段・ステップ）由来で「段を上り切った人」＝卒業者。<b>graduate を「大学卒業」という境目</b>と捉えると、<b>under</b>（下・手前）＋graduate＝まだ境目の手前にいる<b>学部生</b>、<b>graduate student</b>＝境目を越えた先で学ぶ<b>大学院生</b>。口語ではそれぞれ <b>undergrad</b>／<b>grad student</b>。同じ <i>gradus</i>：<b>grade</b>（段階・成績）、<b>gradual</b>（段階的な）、<b>degree</b>（学位）、<b>progress</b>。eg. <b>&quot;My biological mother was a young unwed graduate student.&quot;</b>（私の生みの母は、若い未婚の大学院生でした。Steve Jobs, Stanford commencement speech）／<b>&quot;I'm an undergrad at the University of Tokyo.&quot;</b>（東大の学部生です。）"
+  },
+  {
     "phrase": "pay off",
     "translation": "努力が実を結ぶ・報われる／（借金を）完済する",
     "note": "<b>pay</b>（払う）＋<b>off</b>（離れる・切り離す）。off の core image は「離れる」→払い切って債務から離れる＝完済。そこから「先に出した分が返ってくる」→努力・投資が実を結ぶ、に伸びた。使い方：<b>pay off a loan</b>（ローンを完済する）、<b>hard work pays off</b>（努力は報われる）。近義との区別：<b>pay back</b> は借りたものを返す、<b>pay for</b> は代金を払う。<b>be worth it</b> は「割に合う」の評価だけだが、pay off には「先行投資→回収」の構図がある。eg. <b>&quot;Reading that book paid off.&quot;</b>（あの本を読んだのが実を結んだ。）"
