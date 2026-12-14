@@ -1,5 +1,15 @@
 [
   {
+    "phrase": "as a matter of course",
+    "translation": "当然に・当たり前のこととして",
+    "note": "<b>matter</b>（事柄＝ラテン語 <i>materia</i>「素材・中身」）＋<b>course</b>（流れ・進路＝ラテン語 <i>currere</i>「走る」）→「物事の自然な流れの中の事柄として」→わざわざ考えるまでもなく当然に。語幹共有語：<b>materia</b> material / materialize、<b>cur(r)/cours</b> current / currency / occur / excursion / cursor。naturally（自然の成り行きで）・of course（話し言葉の相槌）より、「いつもの手順として当然そうする」感じが強い。例：She checks her email every morning as a matter of course.（彼女は毎朝当然のようにメールをチェックする。）"
+  },
+  {
+    "phrase": "improvise",
+    "translation": "準備なしにその場で作ってやる・即興でやる（アドリブ）／あり合わせで間に合わせる",
+    "note": "<b>im-</b>（〜でない）＋<b>pro-</b>（前もって）＋<b>vise</b>（見る＝ラテン語 <i>videre</i>）→「前もって見ていない」→予定していないことをその場でやる。<b>provide</b>（前もって見る→備える）の真逆、と覚えると定着しやすい。語幹共有語：<b>im-</b> impossible / improper、<b>pro-</b> provide / prospect / proceed、<b>vis/vid</b> vision / visit / revise / supervise / evident。to は付いてもセットではなく、<b>improvise to the music</b> の to は <b>dance to the music</b> と同じ「〜に合わせて」。類義語：<b>ad-lib</b>（台詞やスピーチをアドリブで言う）、<b>wing it</b>（口語。準備なしでぶっつけ本番でやる）、<b>extemporize</b>（硬い。原稿なしで話す）、<b>make do</b>（あるもので間に合わせる）。eg. <b>&quot;She started improvising to the music.&quot;</b>（彼女は音楽に合わせて即興で踊り出した。）／<b>&quot;I had to improvise a speech.&quot;</b>（スピーチを即興でやるしかなかった。）／<b>&quot;We improvised a table out of boxes.&quot;</b>（箱でテーブルを間に合わせた。）"
+  },
+  {
     "phrase": "hardly / scarcely / rarely / seldom / barely（準否定語）",
     "translation": "ほとんど〜ない／めったに〜ない（形は肯定文でも意味は否定）",
     "note": "これらは<b>否定語を付けなくても、それ自体が「ほとんどない」を表す準否定語</b>。だから <b>not と重ねない</b>（× don't hardly）。<b>hardly</b>＝hard（厳しい・骨が折れる）＋-ly →「骨を折ってやっとのことで」→ほとんど〜ない（程度）。<b>scarcely</b>＝scarce（乏しい）＋-ly →ほとんど〜ない（程度。hardly より硬め）。<b>rarely</b>＝rare（まれな）＋-ly →めったに〜ない（頻度）。<b>seldom</b>＝古英語 <i>seldum</i>（まれに）→めったに〜ない（頻度。rarely より硬い書き言葉）。<b>barely</b>＝bare（むき出しの）＋-ly →かろうじて〜する（ぎりぎりある）。使い分けは軸で整理：<b>程度</b>は hardly / scarcely / barely、<b>頻度</b>は rarely / seldom。語幹共有語：<b>hard</b>（hardship＝困難）、<b>scarce</b>（scarcity＝不足）、<b>rare</b>（rarity＝希少性）。<b>hardly any / hardly anyone / hardly ever</b> のように any 系と組むのが定番。また文頭に置くと倒置になる：<b>Hardly had I arrived when ...</b>（着くか着かないうちに…）、<b>Rarely do I eat out.</b>（外食はめったにしない）。eg. <b>&quot;I hardly know him.&quot;</b>（彼のことはほとんど知らない。）／<b>&quot;I rarely eat out.&quot;</b>（めったに外食しない。）／<b>&quot;She seldom complains.&quot;</b>（彼女はめったに文句を言わない。）／<b>&quot;I could scarcely believe it.&quot;</b>（ほとんど信じられなかった。）"
@@ -1588,5 +1598,20 @@
     "phrase": "get the most out of ~",
     "translation": "〜から最大限のものを得る・〜を最大限に生かす",
     "note": "<b>get</b>（手に入れる）＋<b>the most</b>（最も多いもの）＋<b>out of</b>（〜の中から）→「〜の中から最大限のものを取り出す」が core image。<b>out of</b> のコアは「容器の中から外へ」で、時間・経験・仕事など「中身のあるもの」から価値を引き出す。語幹共有語：<b>make the most of ~</b>（〜を最大限に活用する）／<b>get the best out of ~</b>。collocation: <b>get the most out of your time</b>（時間を最大限に生かす）／<b>get the most out of an experience</b>（経験から最大限に学ぶ）／<b>get the most out of a job</b>（仕事から最大限のものを得る）。近義語との区別：<b>make the most of ~</b> は「与えられたものを最大限に使う」能動的な活用寄り、<b>get the most out of ~</b> は「〜から得られるものを最大限に引き出す」収穫寄りで、ほぼ同義に使われる。<b>take the most of ~</b> とは言わない（take + most of は「〜の大部分を取る」の意味になる）。eg. <b>&quot;I've already gotten the most out of ZeLo.&quot;</b>（ZeLo から得られるものはもう取り尽くした。）"
+  },
+  {
+    "phrase": "go to a place / which ~ to go to",
+    "translation": "〜へ行く／どの〜へ行くか",
+    "note": "<b>go</b> のコアは「ある場所から離れて進む」、<b>to</b> のコアは「到達点へ向かう矢印」。行き先が名詞なら <b>go to + 場所</b> が必須で、疑問詞節でも to は落とせない（<b>which restaurant to go to</b>）。語幹共有語：<b>go to school / go to work</b>（役割としての無冠詞）。collocation: <b>go to a restaurant / decide where to go / which place to go to</b>。近義語との区別：<b>go home / go abroad / go there</b> は home・abroad・there が副詞なので to なし。<b>arrive at / in</b> は到着側で to は使わない。eg. <b>&quot;I chose which restaurant to go to on January 12th.&quot;</b>（1月12日にどの店へ行くか決めた、2026-12-12 journal）／<b>&quot;Let's decide where to go first.&quot;</b>（まずどこへ行くか決めよう。）"
+  },
+  {
+    "phrase": "keep V-ing",
+    "translation": "〜し続ける・繰り返し〜する",
+    "note": "<b>keep</b> のコアは「手元に保持して離さない→状態を保つ」。後ろに <b>-ing</b>（進行中の動作）を置くと「動作を保ち続ける＝〜し続ける」。時制は keep 側に付け、keep 自体は進行形にしない（<b>you just keep questioning me</b>。× you are just keeping questioning me）。語幹共有語：<b>keep going / keep trying / keep asking</b>。collocation: <b>keep questioning someone / keep making the same mistake / keep it up</b>。近義語との区別：<b>continue V-ing</b> はやや硬く中立、<b>go on V-ing</b> は中断なく続ける、<b>keep V-ing</b> は繰り返し・しつこさの色が出やすい。eg. <b>&quot;Why do you just keep questioning me?&quot;</b>（なぜ質問し続けるのですか、2026-12-13 journal）／<b>&quot;Keep practicing and it will get easier.&quot;</b>（練習し続ければ楽になる。）"
+  },
+  {
+    "phrase": "slang / grammar（不可算名詞）",
+    "translation": "スラング／文法（数えられない）",
+    "note": "<b>slang</b> は語源不確かで、俗語全体を指す不可算名詞（<b>almost no slang</b>。× slangs）。<b>grammar</b> はギリシャ語 <i>gramma</i>（文字・書かれたもの）→文字の体系＝文法で、通常不可算（<b>the grammar in textbooks</b>。× grammars）。語幹共有語：<b>grammatical</b>（文法的な）、<b>diagram</b>（図）。collocation: <b>almost no slang / based on the grammar in ~ / a slang expression</b>（個別表現は expression で数える）／<b>a grammar rule / a grammar book</b>（規則・本は数える）。近義語との区別：<b>vocabulary / information</b> も不可算で、個別は a word / a piece of information と数える。eg. <b>&quot;There was almost no slang, and the songs were based on the grammar in textbooks.&quot;</b>（スラングはほぼなく、教科書の文法に基づいていた、2026-12-13 journal）"
   }
 ]
