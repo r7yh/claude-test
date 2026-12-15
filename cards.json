@@ -1,5 +1,10 @@
 [
   {
+    "phrase": "How come ...?",
+    "translation": "なんで〜なの？（カジュアルな「なぜ」）",
+    "note": "<b>how did it come (about) that...?</b>（どうして〜という事態になったのか）が縮まった形とされる。だから後ろは<b>普通の語順（平叙文）のまま</b>で、Why is it that...? と同じく語順を組み替えずに済む。<b>Why</b> より軽く口語的で、フォーマルな文書では避ける。<b>語順を考えたくないときの使い分け</b>：どちらも頭に置けば後ろは平叙文のままで疑問文になる。軽い会話の「なんで？」は <b>How come</b>、「一体なぜ」と強めに問いたいときやフォーマルな場（議論・スピーチ）は <b>Why is it that</b>。Why is it that を毎回使うと詰め寄るように聞こえることがある。eg. <b>&quot;How come you're here?&quot;</b>（なんでここにいるの？）／<b>&quot;How come she didn't call me?&quot;</b>（なんで彼女は電話してこなかったの？）"
+  },
+  {
     "phrase": "as a matter of course",
     "translation": "当然に・当たり前のこととして",
     "note": "<b>matter</b>（事柄＝ラテン語 <i>materia</i>「素材・中身」）＋<b>course</b>（流れ・進路＝ラテン語 <i>currere</i>「走る」）→「物事の自然な流れの中の事柄として」→わざわざ考えるまでもなく当然に。語幹共有語：<b>materia</b> material / materialize、<b>cur(r)/cours</b> current / currency / occur / excursion / cursor。naturally（自然の成り行きで）・of course（話し言葉の相槌）より、「いつもの手順として当然そうする」感じが強い。例：She checks her email every morning as a matter of course.（彼女は毎朝当然のようにメールをチェックする。）"
@@ -1077,7 +1082,7 @@
   {
     "phrase": "Why is it that...?",
     "translation": "なぜ～なの？（事態への嘆き・問い）",
-    "note": "it は「事態・状況」を指す it（It's not that... / It's just that... と同じ仕掛け）。Why is it that S? ＝「なぜ S という事態なのか」。分裂文の焦点抜き出しではない（why を外した Is it that...? が疑問文として成立する）。歌詞では that が省略されて Why is it love is never kind to me? になっている。語幹共有語：It's just that...（実は～なんだ）、It's not that...（～というわけではない）。collocation：Why is it that love is never kind to me?（なぜ愛は私に決して優しくないのか）。近義語との区別：Why is love never...? より感情・嘆きが強い、Why on earth...? はさらに強い驚き・非難。eg. &quot;Why is it that I always fail at the last step?&quot;（なぜ私はいつも最後の段階で失敗するのか。）"
+    "note": "it は「事態・状況」を指す it（It's not that... / It's just that... と同じ仕掛け）。Why is it that S? ＝「なぜ S という事態なのか」。分裂文の焦点抜き出しではない（why を外した Is it that...? が疑問文として成立する）。歌詞では that が省略されて Why is it love is never kind to me? になっている。語幹共有語：It's just that...（実は～なんだ）、It's not that...（～というわけではない）。collocation：Why is it that love is never kind to me?（なぜ愛は私に決して優しくないのか）。近義語との区別：Why is love never...? より感情・嘆きが強い、Why on earth...? はさらに強い驚き・非難。eg. &quot;Why is it that I always fail at the last step?&quot;（なぜ私はいつも最後の段階で失敗するのか。）<b>語順を考えたくないときの使い分け</b>：頭に置けば後ろは平叙文のままで疑問文になる。「一体なぜ」と強めに問いたいときやフォーマルな場は Why is it that、軽い会話の「なんで？」は <b>How come</b>。"
   },
   {
     "phrase": "fixing for X / a fix",
@@ -1613,5 +1618,15 @@
     "phrase": "slang / grammar（不可算名詞）",
     "translation": "スラング／文法（数えられない）",
     "note": "<b>slang</b> は語源不確かで、俗語全体を指す不可算名詞（<b>almost no slang</b>。× slangs）。<b>grammar</b> はギリシャ語 <i>gramma</i>（文字・書かれたもの）→文字の体系＝文法で、通常不可算（<b>the grammar in textbooks</b>。× grammars）。語幹共有語：<b>grammatical</b>（文法的な）、<b>diagram</b>（図）。collocation: <b>almost no slang / based on the grammar in ~ / a slang expression</b>（個別表現は expression で数える）／<b>a grammar rule / a grammar book</b>（規則・本は数える）。近義語との区別：<b>vocabulary / information</b> も不可算で、個別は a word / a piece of information と数える。eg. <b>&quot;There was almost no slang, and the songs were based on the grammar in textbooks.&quot;</b>（スラングはほぼなく、教科書の文法に基づいていた、2026-12-13 journal）"
+  },
+  {
+    "phrase": "nothing like that / there was nothing like that",
+    "translation": "そういうものはなかった・そんなことはなかった",
+    "note": "<b>like</b> のコアは「似ている・〜のような」で、<b>nothing like that</b> は「それに似たもの・そういう類のものは一切ない」。過去の話なら <b>there was nothing like that</b>（× there is nothing about that。about that は「その話題について」で意味がずれる）。語幹共有語：<b>something like that</b>（そういう感じのもの）／<b>anything like that</b>（そういう類の何か。疑問・否定で使う）／<b>look like ~</b>（〜のように見える）。collocation: <b>there was nothing like that</b> / <b>nothing like it</b>（それに匹敵するものはない）/ <b>something like that</b>。近義語との区別：<b>nothing about that</b> は「その件については何もない」で、出来事・類の否定には like が要る。eg. <b>&quot;I just studied all the time today, so there was nothing like that.&quot;</b>（今日はずっと勉強していたので、そういうことはなかった、2026-12-14 journal）／<b>&quot;It was something like that.&quot;</b>（そんな感じだった。）"
+  },
+  {
+    "phrase": "predict questions about ~ / predict + 目的語",
+    "translation": "〜についての質問を予想する／〜を予測する",
+    "note": "<b>predict</b> はラテン語 <i>praedicere</i>＝<b>pre-</b>（前に）＋<b>dic-</b>（言う）で「事前に言い当てる」。他動詞なので目的語が必須で、<b>predict about ~</b> とは言わない。話題を付けるなら名詞を目的語にして <b>about</b> で修飾する（<b>predict questions about self-introduction</b>）。語幹共有語：<b>pre-</b> の仲間 predict / prevent / precede、<b>dic-</b> の仲間 dictate / verdict / dictionary。collocation: <b>predict that ~</b> / <b>predict what ~</b> / <b>predict questions about ~</b> / <b>as predicted</b>。近義語との区別：<b>foresee</b> は先を見通す硬い語、<b>anticipate</b> は予想して備える含み、<b>expect</b> は日常の「〜だと思う・待つ」。eg. <b>&quot;I predicted questions about self-introduction and prepared for them.&quot;</b>（自己紹介についての質問を予想して準備した、2026-12-14 journal）／<b>&quot;I predict that it will rain tomorrow.&quot;</b>（明日は雨だと予測する。）"
   }
 ]
