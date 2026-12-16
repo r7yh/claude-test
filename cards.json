@@ -1,5 +1,25 @@
 [
   {
+    "phrase": "Do you ever ~? / Have you ever ~?（ever の訳）",
+    "translation": "〜することってある？（習慣・頻度）／〜したことある？（経験）",
+    "note": "<b>ever</b> そのものの意味は「<b>いつでも・どの時点でも</b>」。学校で習う「今までに」は、<b>現在完了と組み合わさったときの訳</b>。ever は「その範囲のどこか一回でも」という意味だけを持ち、<b>どの範囲かは時制が決める</b>：<b>Have you ever</b> been to Paris?＝生まれてから今まで→「今までに」／<b>Do you ever</b> cook at home?＝普段の生活全体→「（普段）〜することある」／<b>Did you ever</b> meet him?＝過去のある期間→「（その頃）一度でも」。だから Do you ever 〜? は経験ではなく<b>習慣・頻度</b>を聞く形で、ever は訳では「〜することって<b>ある</b>？」の「ある」に溶け込む。語源：古英語 <i>æfre</i>（由来は不確かなので分解しない）。同じ ever：<b>never</b>（ne「否」＋ever→どの時点でも〜ない）、<b>forever</b>、<b>whenever</b> / <b>however</b>。eg. <b>&quot;Do you ever eat sushi?&quot;</b>（（普段）寿司って食べることある？）／<b>&quot;Have you ever eaten sushi?&quot;</b>（寿司って食べたことある？）／歌詞 <b>&quot;Do you ever hear me calling?&quot;</b>（（毎晩呼んでるけど）僕が呼ぶ声、聞こえることってある？）"
+  },
+  {
+    "phrase": "be indecisive about ~（※ of ではなく about が標準）",
+    "translation": "〜について決められない・優柔不断である",
+    "note": "<b>indecisive</b>＝<b>in</b>（否定）＋<b>de</b>（離して）＋<b>cis</b>（ラテン語 <i>caedere</i>＝切る）＋<b>-ive</b>（性質）→「他の選択肢を切り離せない性質」＝決められない。decide＝「迷いを切り落とす」。同じ cis/cide：<b>scissors</b>、<b>incision</b>（切開）、<b>concise</b>（削ぎ落とした→簡潔な）、<b>precise</b>（前を切りそろえた→正確な）。前置詞は「〜の周りで迷う」イメージの <b>about</b>（強い迷いは <b>over</b> も可）。eg. <b>&quot;I'm so indecisive about what to order.&quot;</b>（何を頼むか全然決められない。）<br>近い語：<b>undecided</b>（今まだ決めていない状態）、<b>hesitant</b>（ためらっている）、<b>on the fence</b>（どっちつかず、口語）、<b>wishy-washy</b>（煮え切らない、軽い非難）。"
+  },
+  {
+    "phrase": "AI（artificial intelligence）の数え方",
+    "translation": "人工知能（技術・分野全体＝不可算／個々のAI＝可算）",
+    "note": "<b>artificial</b>＝ラテン語 <i>ars</i>（技・技術）＋ <i>facere</i>（作る）→「技術で作られた」＝人工の。同じ fac/fic：<b>factory</b>、<b>manufacture</b>、<b>artifact</b>。<b>intelligence</b>＝<b>inter</b>（間）＋ <i>legere</i>（選ぶ・読む）→「物事の間から選び取り、見分ける力」＝知能。同じ leg/lect：<b>select</b>、<b>collect</b>、<b>elect</b>、<b>lecture</b>。数え方：技術・分野全体は不可算で冠詞なし（<b>AI will replace ~</b>）。個々のAIシステムは可算で <b>an AI / AIs</b>。eg. <b>&quot;Some people are skeptical that AI will completely replace lawyers.&quot;</b>（AIが弁護士の仕事をすべて奪うという考えに懐疑的な人もいる。）／<b>&quot;This AI can draft contracts.&quot;</b>（このAIは契約書を起草できる。）<br>近い語：<b>machine learning</b>（AIを実現する手法の一つ、不可算）。"
+  },
+  {
+    "phrase": "lose it / snap / go ballistic（ブチギレる）",
+    "translation": "ブチギレる・キレる（怒りで理性が飛ぶ）",
+    "note": "日常会話の第一候補は <b>totally lose it</b>（it＝冷静さ・理性を「失う」→キレる。totally が「ブチ」の強調）。<b>snap</b>＝張り詰めた糸がプツンと切れる擬音語で、日本語の「キレる（切れる）」とイメージがほぼ同じ（分解不可）。<b>go ballistic</b>＝ballistic（弾道の）＝ギリシャ語 <i>ballein</i>（投げる）由来→ミサイルが発射されたように一気に爆発する＝ブチギレの最上級。語幹共有語：<b>ballistics</b>（弾道学）、<b>problem</b>（pro 前へ＋投げられたもの）、<b>symbol</b>（sym 共に＋投げる）、<b>hyperbole</b>（hyper 超えて＋投げる＝誇張）。強さの目安：<b>get mad</b>（怒る）＜ <b>snap</b>（プツンとキレる・瞬間）＜ <b>lose it / flip out</b>（我を失ってキレる）＜ <b>go ballistic / hit the roof</b>（大爆発）。eg. <b>&quot;My dad totally lost it when he saw the bill.&quot;</b>（請求書を見て父がブチギレた。）／<b>&quot;I just snapped.&quot;</b>（ついキレちゃった。）／<b>&quot;She went ballistic.&quot;</b>（彼女は激怒した。）"
+  },
+  {
     "phrase": "How come ...?",
     "translation": "なんで〜なの？（カジュアルな「なぜ」）",
     "note": "<b>how did it come (about) that...?</b>（どうして〜という事態になったのか）が縮まった形とされる。だから後ろは<b>普通の語順（平叙文）のまま</b>で、Why is it that...? と同じく語順を組み替えずに済む。<b>Why</b> より軽く口語的で、フォーマルな文書では避ける。<b>語順を考えたくないときの使い分け</b>：どちらも頭に置けば後ろは平叙文のままで疑問文になる。軽い会話の「なんで？」は <b>How come</b>、「一体なぜ」と強めに問いたいときやフォーマルな場（議論・スピーチ）は <b>Why is it that</b>。Why is it that を毎回使うと詰め寄るように聞こえることがある。eg. <b>&quot;How come you're here?&quot;</b>（なんでここにいるの？）／<b>&quot;How come she didn't call me?&quot;</b>（なんで彼女は電話してこなかったの？）"
