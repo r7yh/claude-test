@@ -1,5 +1,45 @@
 [
   {
+    "phrase": "concerning ~",
+    "translation": "〜に関して、〜について",
+    "note": "<b>concern</b>（関係する・関わる）の <b>-ing</b> 形が前置詞化したもの。<b>con-</b>（共に）+ <b>cern</b>（ラテン語 cernere・ふるい分ける、見分ける）。cern/cre の仲間：discern（見分ける）/discrete/certain。「その話題に関わっている」→「〜に関して」。about より硬く、文書・メールで使う。<br>eg. <b>&quot;I have a question concerning the contract.&quot;</b>（契約に関して質問があります。）<br>considering＝判断の前提「〜を考慮すると」／concerning＝話題の指定「〜に関して」。regarding / with regard to も concerning とほぼ同じ「話題」の意味。"
+  },
+  {
+    "phrase": "considering ~",
+    "translation": "〜を考慮すると、〜を考えれば",
+    "note": "<b>consider</b>（よく考える）の <b>-ing</b> 形が前置詞化したもの。後ろに名詞・what節・that節を置き「〜を踏まえると」と判断の前提を示す。<b>consider</b> は con-（共に・しっかり）+ sider（一説にラテン語 sidus「星」：星をじっくり観察する）だが語源は確定していない。con- の仲間：connect/contribute/concentrate。<br>eg. <b>&quot;Considering his age, he did very well.&quot;</b>（年齢を考えれば、彼はとてもよくやった。）<br>given ~＝前提として確定した事実を置く（論理的・やや硬い）／considering ~＝事情を汲んで評価を調整する（「〜の割には」の含み）／taking ~ into account＝要素を計算に入れる（手続き的）／in light of ~＝新しい情報を受けて判断を変える（硬い）。"
+  },
+  {
+    "phrase": "acquire",
+    "translation": "習得する、（努力して）身につける",
+    "note": "<b>ac-</b>（ad-の同化形・〜の方へ）+ <b>quire</b>（ラテン語quaerere・探し求める）＝「探し求めて自分の方へ引き寄せる」→努力の末に手に入れる。ad-の仲間：accompany/adjust/adapt。quire/quest/quis-の仲間：require/inquire/conquer/quest/request/exquisite/acquisition。<br>eg. <b>&quot;It takes years to acquire a second language.&quot;</b>（第二言語を習得するには何年もかかる。）<br>learn＝学ぶ過程（習得したかは問わない）／master＝完全に使いこなすレベルまで／pick up＝苦労せず自然に身につける（口語）／acquire＝時間・努力をかけて自分のものにする（やや硬い）。"
+  },
+  {
+    "phrase": "Following one's heart, ...",
+    "translation": "心のままに（副詞的に）",
+    "note": "<b>follow one's heart</b>（心に従う）を <b>-ing</b> にした<b>分詞構文</b>。文頭か文末にカンマで添えて「心のままに〇〇する」と動作の様子を説明する。<b>follow</b> のコアは「後ろについていく」→心を先頭に立たせて自分はその後ろをついていく。<b>one's</b> は主語に合わせて my / her / his に変える。命令文なら <b>Follow your heart.</b>（心のままに行動して）。eg. <b>&quot;Following my heart, I moved to Melbourne.&quot;</b>（心のままに、メルボルンへ移りました。）"
+  },
+  {
+    "phrase": "autonomous vehicle (AV)",
+    "translation": "自動運転車（硬め・技術的）",
+    "note": "会話では <b>a self-driving car</b> が自然。ニュース・業界・法規制の文脈では <b>autonomous vehicle</b>（略して <b>AV</b>）。<b>vehicle</b>＝ラテン語 <i>vehere</i>（<b>運ぶ</b>）＋ <i>-culum</i>（道具）→「運ぶ道具」→乗り物。車だけでなくトラック・バスも含む広い語。同じ「運ぶ」の仲間：<b>vector</b>（運ぶもの→ベクトル・感染の媒介者）、<b>convection</b>（一緒に運ぶ→対流）。発音は <b>VEE</b>-ih-kul（h はほぼ読まない）。類義：<b>driverless car</b>（無人を強調）、<b>robotaxi</b>（無人タクシー）。eg. <b>&quot;Autonomous vehicles still face legal and safety challenges.&quot;</b>（自動運転車には、まだ法制度と安全性の課題がある）"
+  },
+  {
+    "phrase": "self-driving / autonomous driving",
+    "translation": "自動運転",
+    "note": "日常会話は <b>self-driving</b>（自分で運転する）が一番自然：a <b>self-driving car</b>。<b>autonomous</b>＝<b>auto</b>（自分）＋<b>nom</b>（ギリシャ語 nomos：法・ルール）＋<b>-ous</b>（形容詞）→「自分のルールで動く」→自律的な。<b>auto</b> の仲間：<b>automatic</b>、<b>autograph</b>（自分で書く→サイン）、<b>autobiography</b>（自伝）。<b>nom</b> の仲間：<b>economy</b>（家のルール）、<b>astronomy</b>（星のルール）。発音は au-<b>TON</b>-o-mous。類義：<b>driverless</b>（運転手がいない点を強調）、<b>automated driving</b>（公的・技術的な呼び方）。eg. <b>&quot;Self-driving cars could reduce traffic accidents.&quot;</b>（自動運転車は交通事故を減らせるかもしれない）"
+  },
+  {
+    "phrase": "in theory / theoretically",
+    "translation": "理論上は",
+    "note": "<b>theory</b>＝ギリシャ語 <i>theōria</i>（<b>じっと見ること・観察</b>）由来。「眺めて頭の中で組み立てた見取り図」→「理論」。同じ「見る」の仲間：<b>theater</b>（見る場所）、<b>theorem</b>（定理）。<b>in theory</b> の in は「〜の<b>枠の中で</b>」→「理論という枠の中では（現実は別）」。だから <b>in practice</b>（実際には）と対で使うのが定番。<b>theoretically</b>＝theory＋-ical（形容詞）＋-ly（副詞）で、文頭の一語で言える。類義：<b>on paper</b>（書類・計算の上では）、<b>in principle</b>（原則としては・大筋では）、<b>hypothetically</b>（仮の話として）。eg. <b>&quot;In theory, it should work, but in practice, it often doesn't.&quot;</b>（理論上はうまくいくはずだが、実際にはうまくいかないことが多い）"
+  },
+  {
+    "phrase": "It's likely that ~",
+    "translation": "たぶん〜だろう／〜する可能性が高い",
+    "note": "話し手が「起こりそうだ」と見積もる表現。<b>likely</b>＝<b>like</b>（似ている）＋<b>-ly</b>→「本当に起こることに<b>似ている</b>見た目」→「ありそう」（古ノルド語 <i>líkligr</i> 由来）。-ly だが<b>形容詞</b>（lovely, friendly と同じ）。It は形式主語で、<b>S is likely to V</b> に言い換え可：It's likely that AI will replace some jobs. ＝ AI is likely to replace some jobs. 確信度：<b>certain</b> ＞ <b>likely</b> ≒ probable ＞ <b>possible</b>。反対は <b>unlikely</b>。断定を避けて主張をやわらげる（hedging）ので IELTS Writing で使いやすい。eg. <b>&quot;It's likely that it will rain tomorrow.&quot;</b>（明日はたぶん雨だろう）"
+  },
+  {
     "phrase": "Do you ever ~? / Have you ever ~?（ever の訳）",
     "translation": "〜することってある？（習慣・頻度）／〜したことある？（経験）",
     "note": "<b>ever</b> そのものの意味は「<b>いつでも・どの時点でも</b>」。学校で習う「今までに」は、<b>現在完了と組み合わさったときの訳</b>。ever は「その範囲のどこか一回でも」という意味だけを持ち、<b>どの範囲かは時制が決める</b>：<b>Have you ever</b> been to Paris?＝生まれてから今まで→「今までに」／<b>Do you ever</b> cook at home?＝普段の生活全体→「（普段）〜することある」／<b>Did you ever</b> meet him?＝過去のある期間→「（その頃）一度でも」。だから Do you ever 〜? は経験ではなく<b>習慣・頻度</b>を聞く形で、ever は訳では「〜することって<b>ある</b>？」の「ある」に溶け込む。語源：古英語 <i>æfre</i>（由来は不確かなので分解しない）。同じ ever：<b>never</b>（ne「否」＋ever→どの時点でも〜ない）、<b>forever</b>、<b>whenever</b> / <b>however</b>。eg. <b>&quot;Do you ever eat sushi?&quot;</b>（（普段）寿司って食べることある？）／<b>&quot;Have you ever eaten sushi?&quot;</b>（寿司って食べたことある？）／歌詞 <b>&quot;Do you ever hear me calling?&quot;</b>（（毎晩呼んでるけど）僕が呼ぶ声、聞こえることってある？）"
@@ -1648,5 +1688,10 @@
     "phrase": "predict questions about ~ / predict + 目的語",
     "translation": "〜についての質問を予想する／〜を予測する",
     "note": "<b>predict</b> はラテン語 <i>praedicere</i>＝<b>pre-</b>（前に）＋<b>dic-</b>（言う）で「事前に言い当てる」。他動詞なので目的語が必須で、<b>predict about ~</b> とは言わない。話題を付けるなら名詞を目的語にして <b>about</b> で修飾する（<b>predict questions about self-introduction</b>）。語幹共有語：<b>pre-</b> の仲間 predict / prevent / precede、<b>dic-</b> の仲間 dictate / verdict / dictionary。collocation: <b>predict that ~</b> / <b>predict what ~</b> / <b>predict questions about ~</b> / <b>as predicted</b>。近義語との区別：<b>foresee</b> は先を見通す硬い語、<b>anticipate</b> は予想して備える含み、<b>expect</b> は日常の「〜だと思う・待つ」。eg. <b>&quot;I predicted questions about self-introduction and prepared for them.&quot;</b>（自己紹介についての質問を予想して準備した、2026-12-14 journal）／<b>&quot;I predict that it will rain tomorrow.&quot;</b>（明日は雨だと予測する。）"
+  },
+  {
+    "phrase": "get mad that ~ / get mad at the fact that ~",
+    "translation": "〜ということに腹を立てる",
+    "note": "<b>get</b> のコアは「ある状態に至る・なる」で、<b>get mad</b> は「怒った状態になる」。怒りの理由を文で言うときは <b>get mad that + 文</b> が自然で、<b>angry / upset that + 文</b> と同じ型。前置詞 <b>at</b> のコアは「一点を狙う矢印」で、後ろには名詞句が要るため <b>at that + 文</b> とは言えず、文を名詞化して <b>at the fact that + 文</b> にする。語幹共有語：<b>mad at someone</b>（人に腹を立てる）／<b>mad about ~</b>（〜について怒っている）／<b>get angry / get upset</b>。collocation: <b>get mad at someone</b> / <b>get mad about something</b> / <b>get mad that ~</b> / <b>get mad at the fact that ~</b>。近義語との区別：<b>lose it</b> は冷静さを失ってキレる強い表現で、後ろに that 節は続けられず <b>lose it when / because ~</b> や <b>lose it over ~</b> でつなぐ（既存の lose it 行参照）。eg. <b>&quot;I just got mad that you kept questioning me so many times.&quot;</b>（何度も質問し続けることに腹が立った、2026-12-16 journal）／<b>&quot;I got mad at the fact that he kept asking.&quot;</b>（彼が聞き続けたことに腹が立った。）"
   }
 ]
