@@ -1,5 +1,35 @@
 [
   {
+    "phrase": "be hit by flooding",
+    "translation": "洪水に見舞われる",
+    "note": "<b>hit</b>＝外から一撃を食らう（災害・不況が「襲う」）。<b>flood</b> は古英語 flōd で <b>flow</b>（流れる）と同系、印欧語根 *pleu-（流れる）。仲間：flow / float / fleet / pluvial（雨の）。<br>eg. <b>&quot;Our town was hit by flooding last year.&quot;</b>（去年、私たちの町は洪水に見舞われました。）<br>be hit by flooding＝会話・ニュースの定番／be flooded＝場所が水浸しになる状態／be inundated＝改まった語。<b>in-</b>（中へ）+ <b>unda</b>（波）。仲間：undulate / abundant / redundant。比喩で「(仕事・メールが)殺到する」にも使う。"
+  },
+  {
+    "phrase": "period",
+    "translation": "期間、時期",
+    "note": "<b>peri-</b>（周りに）+ <b>hodos</b>（ギリシャ語で道・行くこと）＝ひと回り→周期→区切られた時間。仲間：perimeter / peripheral / method / exodus / episode。<br>eg. <b>&quot;You can't cancel during this period.&quot;</b>（この期間中は解約できません。）<br>period＝区切られた時間一般／term＝始まりと終わりが決まった期限（任期・学期）／duration＝続いている長さ／span＝端から端までの幅。"
+  },
+  {
+    "phrase": "extreme",
+    "translation": "極端な、極度の",
+    "note": "ラテン語 <b>extremus</b>（いちばん外側の）＝<b>extr-</b>（外に）+ 最上級の語尾 <b>-emus</b>。真ん中からいちばん遠い端→極端。仲間：extra / exterior / external / extraneous。<br>eg. <b>&quot;That's an extreme example.&quot;</b>（それは極端な例です。）<br>extreme＝端まで振れている／excessive＝量が度を越えている／radical＝根本から変える／drastic＝変化や手段が思い切っている。"
+  },
+  {
+    "phrase": "the Atlantic (Ocean)",
+    "translation": "大西洋",
+    "note": "<b>Atlant-</b>（ギリシャ神話のアトラス）+ <b>-ic</b>（〜の）＝「アトラスの（海）」。北西アフリカのアトラス山脈の向こうの海。仲間：atlas（地図帳）/ Atlantis（アトラスの島）。形容詞は transatlantic（大西洋を越える）。<br>eg. <b>&quot;We flew across the Atlantic.&quot;</b>（大西洋を飛行機で横断しました。）<br>Atlantic＝大西洋／Pacific＝太平洋（原義は「平和な」）。海の名前は the を付ける。"
+  },
+  {
+    "phrase": "gut",
+    "translation": "腸・はらわた／直感／度胸（guts）／骨抜きにする",
+    "note": "語幹分解はできない語。古英語 <b>guttas</b>（腸）で、geotan（注ぐ）と同系。「中身が流れる管」→腹の奥→直感・度胸。同じ印欧語根 *gheu-（注ぐ）の仲間：fuse / refund / diffuse。<br>eg. <b>&quot;My gut says something is wrong.&quot;</b>（直感的に、何かおかしい気がします。）<br>gut＝腹の底の感覚／instinct＝本能／intuition＝理屈抜きの洞察／hunch＝根拠の薄い予感。"
+  },
+  {
+    "phrase": "proactive",
+    "translation": "先回りして自分から動く、積極的に先手を打つ",
+    "note": "発音 米 /proʊˈæktɪv/・英 /prəʊˈæktɪv/。<b>pro-</b>（前へ・先に）+ <b>act</b>（行う）+ <b>-ive</b>（〜する性質の）。pro- の仲間：progress / provide / prospect。act の仲間：action / react / interact。問題が起きる前に先に動く性質。反対は reactive（起きてから対処する）。<br>eg. <b>&quot;She's very proactive about her health, so she gets checkups every year.&quot;</b>（彼女は健康に先回りして気を配っていて、毎年健診を受けている。）<br>proactive＝自分から先回り／reactive＝起きてから対処／preventive＝予防目的に絞った言い方（preventive medicine など）。"
+  },
+  {
     "phrase": "concerning ~",
     "translation": "〜に関して、〜について",
     "note": "<b>concern</b>（関係する・関わる）の <b>-ing</b> 形が前置詞化したもの。<b>con-</b>（共に）+ <b>cern</b>（ラテン語 cernere・ふるい分ける、見分ける）。cern/cre の仲間：discern（見分ける）/discrete/certain。「その話題に関わっている」→「〜に関して」。about より硬く、文書・メールで使う。<br>eg. <b>&quot;I have a question concerning the contract.&quot;</b>（契約に関して質問があります。）<br>considering＝判断の前提「〜を考慮すると」／concerning＝話題の指定「〜に関して」。regarding / with regard to も concerning とほぼ同じ「話題」の意味。"
