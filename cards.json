@@ -1,5 +1,15 @@
 [
   {
+    "phrase": "devastating / It was devastating.",
+    "translation": "打ちのめされるほどつらい／（ショックで）最悪だった",
+    "note": "<b>de-</b>（強意：すっかり）＋<b>vast</b>（ラテン語 <i>vastare</i>「荒らす・空っぽにする」← <i>vastus</i>「空っぽの・荒れ果てた」）＋<b>-ate</b>（動詞化）＋<b>-ing</b>＝「すっかり荒れ地にしてしまうような」。本来は町や国を壊滅させる意味で、そこから「心を壊滅させるほどの精神的ダメージ」へ広がった。語幹共有語：<b>devastation</b>（壊滅・打撃）、<b>vast</b>（広大な＝何もなく広がる）、<b>waste</b>（荒れ地・無駄）。Jobs のスピーチ：<b>What had been the focus of my entire adult life was gone, and it was devastating.</b>（大人になってからの人生のすべてを注いできたものがなくなり、打ちのめされた。）使い分け：日常の不運（電車遅延・雨）は <b>It was terrible / awful</b>、散々な一日は <b>the worst day ever</b>、失恋・不合格・大切なものの喪失など人生レベルのショックは <b>It was devastating</b>。日常の小さな不運に使うと大げさに聞こえる。eg. <b>&quot;I heard you didn't get the job.&quot; — &quot;Yeah… it was devastating.&quot;</b>（本当にショックだった。）"
+  },
+  {
+    "phrase": "annex",
+    "translation": "（動）併合する、付け加える／（名）別館、付属書類（Annex 1＝別紙1）",
+    "note": "<b>an-</b>（＝ad-、〜へ）+ <b>nectere</b>（ラテン語で結ぶ・縛る）＝「〜に結びつける」。仲間：connect / connection / nexus（結びつき）、adhere / append / adjoin（ad-）。発音：動詞 /əˈneks/、名詞 /ˈæneks/（英では名詞を annexe とつづることも）。<br>eg. <b>&quot;Russia annexed Crimea in 2014.&quot;</b>（ロシアは2014年にクリミアを併合した。）<br>annex＝領土を（多くは力ずくで）自国に組み込む／merge＝対等に合わさって一つになる／attach＝物理的にくっつける。契約書では Annex / Schedule / Exhibit がいずれも「別紙・付属書類」。"
+  },
+  {
     "phrase": "board of directors",
     "translation": "取締役会",
     "note": "<b>board</b>＝もとは「板」→「会議の卓」→「その卓を囲む人たち（合議体）」。<b>director</b>＝取締役。文中では the board と略すことが多い。仲間：boardroom（取締役会室）／on the board（取締役を務める）。例：The board of directors approved the merger."
