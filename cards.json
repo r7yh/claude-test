@@ -1,5 +1,15 @@
 [
   {
+    "phrase": "animated",
+    "translation": "（会話・人が）生き生きとした、活気のある／アニメーションの",
+    "note": "<b>anim</b>（ラテン語 <i>anima</i>「息・魂・命」）＋<b>-ate</b>（〜にする）＋<b>-ed</b>（〜された）＝「命を吹き込まれた」。人や会話に命が入る→生き生きした、絵に命が入る→アニメの。語幹共有語：<b>animal</b>（息をするもの）、<b>inanimate</b>（命のない）、<b>unanimous</b>（心が一つ＝満場一致の）。<br>eg. <b>&quot;We had an animated discussion about the movie.&quot;</b>（私たちはその映画について活発に語り合った。）／<b>&quot;I love animated films.&quot;</b>（アニメ映画が大好きです。）<br>animated＝表情・身ぶり・話し方に活気が出ている／lively＝活気がある全般（人・街・会話）／energetic＝体力・行動力がある／heated＝怒りを含んで白熱した。"
+  },
+  {
+    "phrase": "paragraph",
+    "translation": "段落",
+    "note": "<b>para-</b>（ギリシャ語「そばに」）＋<b>graph</b>（ギリシャ語 <i>graphein</i>「書く」）＝「（本文の）そばに書いたもの」。元はギリシャ語 <i>paragraphos</i>＝話の切れ目を示すために行頭の下に引いた短い線（印）のこと。そこから「その印で区切られた文のまとまり」＝段落へ意味が移った。語幹共有語：<b>parallel / paraphrase</b>（para-）、<b>autograph / photograph / graphic</b>（graph）。<br>eg. <b>&quot;In the first paragraph, state your opinion clearly.&quot;</b>（最初の段落で自分の意見をはっきり述べなさい。）<br>paragraph＝改行で区切られる「段落」／section＝見出しの付いた「節・項」（複数の段落を含む）／passage＝文章から切り出した「一節・抜粋」（長さは問わない）。"
+  },
+  {
     "phrase": "devastating / It was devastating.",
     "translation": "(人生レベルで)つらい／（人生レベルで）最悪だった",
     "note": "<b>de-</b>（強意：すっかり）＋<b>vast</b>（ラテン語 <i>vastare</i>「荒らす・空っぽにする」← <i>vastus</i>「空っぽの・荒れ果てた」）＋<b>-ate</b>（動詞化）＋<b>-ing</b>＝「すっかり荒れ地にしてしまうような」。本来は町や国を壊滅させる意味で、そこから「心を壊滅させるほどの精神的ダメージ」へ広がった。語幹共有語：<b>devastation</b>（壊滅・打撃）、<b>vast</b>（広大な＝何もなく広がる）、<b>waste</b>（荒れ地・無駄）。Jobs のスピーチ：<b>What had been the focus of my entire adult life was gone, and it was devastating.</b>（大人になってからの人生のすべてを注いできたものがなくなり、打ちのめされた。）使い分け：日常の不運（電車遅延・雨）は <b>It was terrible / awful</b>、散々な一日は <b>the worst day ever</b>、失恋・不合格・大切なものの喪失など人生レベルのショックは <b>It was devastating</b>。日常の小さな不運に使うと大げさに聞こえる。eg. <b>&quot;I heard you didn't get the job.&quot; — &quot;Yeah… it was devastating.&quot;</b>（本当にショックだった。）"
@@ -1748,5 +1758,25 @@
     "phrase": "get mad that ~ / get mad at the fact that ~",
     "translation": "〜ということに腹を立てる",
     "note": "<b>get</b> のコアは「ある状態に至る・なる」で、<b>get mad</b> は「怒った状態になる」。怒りの理由を文で言うときは <b>get mad that + 文</b> が自然で、<b>angry / upset that + 文</b> と同じ型。前置詞 <b>at</b> のコアは「一点を狙う矢印」で、後ろには名詞句が要るため <b>at that + 文</b> とは言えず、文を名詞化して <b>at the fact that + 文</b> にする。語幹共有語：<b>mad at someone</b>（人に腹を立てる）／<b>mad about ~</b>（〜について怒っている）／<b>get angry / get upset</b>。collocation: <b>get mad at someone</b> / <b>get mad about something</b> / <b>get mad that ~</b> / <b>get mad at the fact that ~</b>。近義語との区別：<b>lose it</b> は冷静さを失ってキレる強い表現で、後ろに that 節は続けられず <b>lose it when / because ~</b> や <b>lose it over ~</b> でつなぐ（既存の lose it 行参照）。eg. <b>&quot;I just got mad that you kept questioning me so many times.&quot;</b>（何度も質問し続けることに腹が立った、2026-12-16 journal）／<b>&quot;I got mad at the fact that he kept asking.&quot;</b>（彼が聞き続けたことに腹が立った。）"
+  },
+  {
+    "phrase": "the Olympics / Olympic (adj)",
+    "translation": "オリンピック（大会）／オリンピックの（形容詞）",
+    "note": "<b>Olympic</b> はギリシャの <i>Olympia</i>（オリンピア）由来の形容詞で、大会そのものを名詞で指すときは複数形に the を付けた <b>the Olympics</b> が定型（× get involved with Olympic）。名詞を修飾するときは <b>Olympic Games / an Olympic athlete</b>。語幹共有語：<b>Olympian</b>（オリンピック選手）／<b>Olympia</b>（地名）。collocation: <b>get involved with the Olympics</b> / <b>host the Olympics</b> / <b>compete in the Olympics</b>。近義語との区別：<b>the Olympic Games</b> は正式寄りの言い方で、日常は the Olympics が普通。eg. <b>&quot;I didn't know why companies are trying to get involved with the Olympics, but now I know it.&quot;</b>（企業がなぜオリンピックに関わろうとするのか分からなかったが、今は分かる、2026-12-21 journal）"
+  },
+  {
+    "phrase": "uncomfortably familiar",
+    "translation": "落ち着かないほど馴染み深い・見覚えがありすぎて居心地が悪い",
+    "note": "<b>familiar</b> はラテン語 <i>familia</i>（家族・世帯）由来で「家族のように身近な・よく知っている」がコア。<b>uncomfortably</b>（un- 否定＋comfort 快適さ＋-ably）は「快適でないほどに」で、馴染み深さが度を越して落ち着かなさを生む逆説の組み合わせ。語幹共有語：<b>family</b>／<b>familiarize oneself with ~</b>（〜に慣れる）、<b>comfortable / discomfort</b>。collocation: <b>feel uncomfortably familiar</b> / <b>sound uncomfortably familiar</b>。近義語との区別：単に <b>familiar</b> は肯定的な「よく知っている」、<b>uncomfortably familiar</b> は「知りすぎていて居心地が悪い・自分のことのようで刺さる」。eg. <b>&quot;The excuse sounded uncomfortably familiar.&quot;</b>（その言い訳は、落ち着かないほど聞き覚えがあった。）"
+  },
+  {
+    "phrase": "I'm not sure if ~ / I wonder if ~",
+    "translation": "〜かどうか分からない・〜か迷う",
+    "note": "「迷う」が判断がつかない意味なら <b>I'm not sure if + 文</b> が汎用で、<b>sure</b> のコアは「確かで揺るがない」、not sure で「確信が持てない」。やや自問寄りに言うなら <b>I wonder if ~</b>（wonder は「不思議に思う・〜かなと思う」）。語幹共有語：<b>be sure of ~</b>／<b>make sure ~</b>（確かめる）、<b>wonderful</b>（驚くほど素晴らしい）。collocation: <b>I'm not sure if that's right</b> / <b>I wonder if that's correct</b>。近義語との区別：選択肢の間で決めかねる「迷う」は <b>I can't decide</b>、道に迷うは <b>get lost</b> で、判断の迷いとは別。eg. <b>&quot;I'm not sure if that's right.&quot;</b>（それが正しいか迷う、2026-12-22）／<b>&quot;I wonder if that's correct.&quot;</b>（それが正しいのかなと思う。）"
+  },
+  {
+    "phrase": "Don't worry about whether ~",
+    "translation": "〜かどうか気にしないで",
+    "note": "「迷うな（気にせず）」は <b>worry about whether + 文</b> の否定形で言う。<b>worry</b> のコアは「心をかき回して悩む」、<b>whether</b> は「〜かどうか」を名詞節にする語で about の後ろに置ける。語幹共有語：<b>worried about ~</b>／<b>Don't worry about it.</b>（既存行参照）。collocation: <b>Don't worry about whether it's correct</b> / <b>worry about whether to do ~</b>。近義語との区別：<b>Don't wonder if ~</b> とは言わない（wonder は自問で、命令で止める対象にならない）。<b>Don't mind if ~</b> は「〜でも構わない」で意味が違う。eg. <b>&quot;Don't worry about whether it's grammatically correct.&quot;</b>（文法が正しいか気にしないで、2026-12-22）"
   }
 ]
